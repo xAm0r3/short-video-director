@@ -37,8 +37,6 @@
 ```
 short-video-director/
 ├── SKILL.md                      # 主文件：能力地图、工作流路由、工作流 A–G、输出边界、参考文件速查
-├── agents/
-│   └── doubao.yaml               # 展示名与短描述
 ├── references/
 │   ├── 00-知识体系总览.md        # 知识地图、公式表、需求路由、文件索引
 │   ├── 01-选题借鉴与核心卖点.md
